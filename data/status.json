@@ -1,15 +1,12 @@
 {
- "lastRunAt": "2026-12-10T16:00:21.761Z",
+ "lastRunAt": "2026-12-11T17:12:23.275Z",
  "schedule": "하루 한 번, 보통 오후 6시쯤",
  "model": "claude-haiku-5-5",
  "fx": {
-  "jpy100": 819.04,
+  "jpy100": 821.14,
   "from": "open.er-api.com"
  },
- "notified": [
-  "GitHub"
- ],
- "summary": "노선 4개를 확인했어요. 목표가 이하인 표가 2건 있어요.",
+ "summary": "노선 4개를 확인했어요. 목표가 이하인 표가 2건 있어요, 이미 알린 표예요.",
  "hits": [
   {
    "id": "sel-oka-rt",
@@ -38,9 +35,9 @@
  ],
  "usage": {
   "calls": 14,
-  "input_tokens": 256959,
-  "output_tokens": 52920,
-  "thinking_tokens": 41249,
+  "input_tokens": 256949,
+  "output_tokens": 50220,
+  "thinking_tokens": 37735,
   "fetches": 14
  }
 }
