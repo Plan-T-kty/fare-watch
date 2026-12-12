@@ -1,9 +1,9 @@
 {
- "lastRunAt": "2026-12-11T17:12:23.275Z",
+ "lastRunAt": "2026-12-12T16:07:11.543Z",
  "schedule": "하루 한 번, 보통 오후 6시쯤",
  "model": "claude-haiku-5-5",
  "fx": {
-  "jpy100": 821.14,
+  "jpy100": 821.88,
   "from": "open.er-api.com"
  },
  "summary": "노선 4개를 확인했어요. 목표가 이하인 표가 2건 있어요, 이미 알린 표예요.",
@@ -35,9 +35,9 @@
  ],
  "usage": {
   "calls": 14,
-  "input_tokens": 256949,
-  "output_tokens": 50220,
-  "thinking_tokens": 37735,
+  "input_tokens": 256829,
+  "output_tokens": 66247,
+  "thinking_tokens": 53323,
   "fetches": 14
  }
 }
