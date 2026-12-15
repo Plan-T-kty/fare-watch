@@ -1,9 +1,9 @@
 {
- "lastRunAt": "2026-12-14T16:24:59.489Z",
+ "lastRunAt": "2026-12-15T20:54:46.757Z",
  "schedule": "하루 한 번, 보통 오후 6시쯤",
  "model": "claude-haiku-5-5",
  "fx": {
-  "jpy100": 821.87,
+  "jpy100": 818.99,
   "from": "open.er-api.com"
  },
  "notified": [
@@ -22,10 +22,10 @@
   {
    "id": "sel-kix-rt",
    "kind": "n",
-   "price": 217523,
+   "price": 216983,
    "target": 250000,
-   "dep": "2027-04-13",
-   "ret": "2027-04-15"
+   "dep": "2027-04-07",
+   "ret": "2027-04-11"
   }
  ],
  "errors": [
@@ -38,9 +38,9 @@
  ],
  "usage": {
   "calls": 14,
-  "input_tokens": 257120,
-  "output_tokens": 50161,
-  "thinking_tokens": 37707,
-  "fetches": 16
+  "input_tokens": 256293,
+  "output_tokens": 59547,
+  "thinking_tokens": 46969,
+  "fetches": 14
  }
 }
