@@ -1,9 +1,9 @@
 {
- "lastRunAt": "2026-12-17T07:49:31.191Z",
+ "lastRunAt": "2026-12-18T07:22:13.203Z",
  "schedule": "하루 한 번, 보통 오후 6시쯤",
  "model": "claude-haiku-5-5",
  "fx": {
-  "jpy100": 834.92,
+  "jpy100": 832.23,
   "from": "open.er-api.com"
  },
  "notified": [
@@ -24,8 +24,8 @@
    "kind": "n",
    "price": 216983,
    "target": 250000,
-   "dep": "2027-05-31",
-   "ret": "2027-06-02"
+   "dep": "2027-06-07",
+   "ret": "2027-06-09"
   }
  ],
  "errors": [
@@ -38,9 +38,9 @@
  ],
  "usage": {
   "calls": 14,
-  "input_tokens": 256241,
-  "output_tokens": 62111,
-  "thinking_tokens": 49066,
-  "fetches": 14
+  "input_tokens": 256092,
+  "output_tokens": 59036,
+  "thinking_tokens": 46073,
+  "fetches": 15
  }
 }
