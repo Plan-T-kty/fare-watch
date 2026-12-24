@@ -35,7 +35,7 @@
       "winFrom": "",
       "winTo": "",
       "nights": 4,
-      "on": true,
+      "on": false,
       "order": 2,
       "createdAt": "2026-11-15T12:19:01Z"
     },
