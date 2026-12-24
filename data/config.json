@@ -52,7 +52,7 @@
       "winTo": "",
       "nights": 3,
       "viaNights": 2,
-      "on": true,
+      "on": false,
       "order": 3,
       "createdAt": "2026-11-15T12:55:00Z"
     },
