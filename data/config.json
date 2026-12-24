@@ -72,6 +72,23 @@
       "on": true,
       "order": 4,
       "createdAt": "2026-11-15T15:37:19.947Z"
+    },
+    {
+      "id": "sel-oka-rt-2",
+      "from": "SEL",
+      "via": "",
+      "to": "OKA",
+      "trip": "rt",
+      "back": true,
+      "target": 200000,
+      "targetHol": 250000,
+      "winFrom": "2027-01-02",
+      "winTo": "2027-01-05",
+      "nights": 7,
+      "viaNights": 2,
+      "on": true,
+      "order": 5,
+      "createdAt": "2026-12-24T08:44:37.258Z"
     }
   ]
 }
