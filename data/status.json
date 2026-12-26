@@ -1,15 +1,14 @@
 {
- "lastRunAt": "2026-12-25T08:12:02.823Z",
+ "lastRunAt": "2026-12-26T07:51:00.931Z",
  "schedule": "하루 한 번, 보통 오후 6시쯤",
  "model": "claude-haiku-5-5",
  "fx": {
-  "jpy100": 824.25,
+  "jpy100": 825.04,
   "from": "open.er-api.com"
  },
  "summary": "노선 5개를 확인했어요. 목표가 이하인 표는 아직 없어요.",
  "hits": [],
  "errors": [
-  "스카이스캐너 서울→후쿠오카: 운임 페이지가 아니었어요",
   "스카이스캐너 서울→오키나와: 운임 페이지가 아니었어요",
   "스카이스캐너 인천→후쿠오카: 운임 페이지가 아니었어요",
   "스카이스캐너 후쿠오카→오키나와: 운임 페이지가 아니었어요",
@@ -18,9 +17,9 @@
  ],
  "usage": {
   "calls": 14,
-  "input_tokens": 255311,
-  "output_tokens": 57974,
-  "thinking_tokens": 44409,
+  "input_tokens": 282378,
+  "output_tokens": 61599,
+  "thinking_tokens": 47831,
   "fetches": 14
  }
 }
